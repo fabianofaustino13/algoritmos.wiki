@@ -4,7 +4,7 @@ Welcome to the algoritmos wiki!
 1. git init
 1. git add .
 1. git commit -m "first commit"
-1. git remote add origin https://github.com/fabianofaustino13/teste.git
+1. git remote add origin https://github.com/fabianofaustino13/algoritmos.git
 1. git push -u origin master
 
 
